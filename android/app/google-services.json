@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "599868591807",
+    "project_id": "receipt-scanner-app-cfca8",
+    "storage_bucket": "receipt-scanner-app-cfca8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:599868591807:android:521223301552c1beea400a",
+        "android_client_info": {
+          "package_name": "com.company.receiptscanner.receipt_scanner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfKD_Y1AcE2rj-SbA8viY6UJPys3A2Qo8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:599868591807:android:c8f30b56c25bed01ea400a",
+        "android_client_info": {
+          "package_name": "com.example.receiptscanner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfKD_Y1AcE2rj-SbA8viY6UJPys3A2Qo8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
